@@ -22,3 +22,6 @@ Time estimated: 2 h; taken 2 h; date started: 2021-01-11; date completed: 2021-0
 </pre>
 * Create a new container using BCB420 dockerfile  
 * Create a new notebook in docker Rstudio and save the file to a local folder  
+
+**_conclusion_**
+* Setting up all required tools for this course include Github setup and docker installation.
