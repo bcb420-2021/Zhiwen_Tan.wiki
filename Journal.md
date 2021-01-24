@@ -1,8 +1,8 @@
-- [Journal](#Journal)
-  * [**Set up environment**](#--set-up-environment--)
-  * [**R code review**](#--r-code-review--)
+- [Journal](#journal)
+  * [Set up environment](#set-up-environment)
+  * [R code review](#r-code-review)
 # Journal
-## **Set up environment** ##
+## Set up environment
 **_objective_**
 * submit issue in the Student Wiki repo - issues
 * Set up Student Wiki Page in the repo.
@@ -30,7 +30,7 @@ Time estimated: 2 h; taken 2 h; date started: 2021-01-11; date completed: 2021-0
 **_conclusion_**
 * Setting up all required tools for this course include Github setup and docker installation.
 
-## **R code review** ##
+## R code review
 **_objective_**
 * Review basic R code and basic bioinformatics knowladge 
 
