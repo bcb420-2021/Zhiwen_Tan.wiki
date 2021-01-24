@@ -21,4 +21,4 @@ _prograss_
   risserlin/bcb420-base-image:winter2021
 </pre>
 * Create a new container using BCB420 dockerfile  
-* Create a new notebook in docker Rstudio   
+* Create a new notebook in docker Rstudio and save the file to a local folder  
