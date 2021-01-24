@@ -1,5 +1,5 @@
 # Zhiwen Tan's journal entry for BCB420
-### **Set up environment** ###
+## **Set up environment** ##
 **_objective_**
 * submit issue in the Student Wiki repo - issues
 * Set up Student Wiki Page in the repo.
