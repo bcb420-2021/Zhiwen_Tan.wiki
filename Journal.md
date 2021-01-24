@@ -11,7 +11,7 @@
 
 Time estimated: 2 h; taken 2 h; date started: 2021-01-11; date completed: 2021-01-11
 
-**_prograss_**
+**_progress_**
 * Set up github journal entry
 * Add my repo and journal link to student wiki page
 * Install Docker through terminal
