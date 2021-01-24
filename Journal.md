@@ -1,6 +1,6 @@
 # Zhiwen Tan's journal entry for BCB420
 ### **Set up environment** ###
-_objective_
+**_objective_**
 * submit issue in the Student Wiki repo - issues
 * Set up Student Wiki Page in the repo.
 * Start course journal on your repo wiki.
@@ -10,7 +10,7 @@ _objective_
 * Document progress as a new entry in the journal
 Time estimated: 2 h; taken 2 h; date started: 2021-01-11; date completed: 2021-01-11
 
-_prograss_
+**_prograss_**
 * Set up github journal entry
 * Add my repo and journal link to student wiki page
 * Install Docker through terminal
