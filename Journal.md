@@ -8,6 +8,7 @@
 * download and install docker
 * create a new image and container from the bcb420 Dockerfile
 * Document progress as a new entry in the journal
+
 Time estimated: 2 h; taken 2 h; date started: 2021-01-11; date completed: 2021-01-11
 
 **_prograss_**
