@@ -1,6 +1,6 @@
 - [Journal](#journal)
   * [Set up environment](#set-up-environment)
-  * [R code review](#r-code-review)
+  * [Assignment 1](#assignment-1)
 # Journal
 ## Set up environment
 **_objective_**
@@ -29,17 +29,6 @@ Time estimated: 2 h; taken 2 h; date started: 2021-01-11; date completed: 2021-0
 
 **_conclusion_**
 * Setting up all required tools for this course include Github setup and docker installation.
-
-## R code review
-**_objective_**
-* Review basic R code and basic bioinformatics knowledge 
-
-Time estimated: 2 days; taken 2 days; date started: 2021-01-21; date completed: 2021-01-23
-
-**_progress_**
-* 
-
-**_conclusion_**
 
 ## Assignment 1
 **_objective_**
