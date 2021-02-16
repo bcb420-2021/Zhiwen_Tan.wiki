@@ -44,7 +44,8 @@ Time estimated: 2 days; taken 2 days; date started: 2021-01-21; date completed: 
 ## Assignment 1
 **_objective_**
 
-Time estimated: 2 days; taken 2 days; date started: 2021-01-21; date completed: 2021-01-23
+Time estimated: 2 days; taken 2 days; date started: 2021-02-16; date completed: 2021-02-18
+
 **_progress_**
 
 **_conclusion_**
