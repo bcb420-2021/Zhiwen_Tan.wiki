@@ -37,4 +37,7 @@ Time estimated: 2 days; taken 2 days; date started: 2021-02-16; date completed: 
 
 **_progress_**
 
+*Download GEOmetadb
+*Search for dataset
+
 **_conclusion_**
