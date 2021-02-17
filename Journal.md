@@ -39,6 +39,6 @@ Time estimated: 2 days; taken 2 days; date started: 2021-02-16; date completed: 
 
 * Download GEOmetadb through Rstudio 
 * Search for a dataset Using GEOmetadb
-* Use Paste function to limit the results, make sure all results are later than 2012. Also, the organism was set to Hono sapiens, the title was set to obese, and the technology was set to high throughput seq. After a search, I choose to use [GSE145412}(https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145412 ) as my dataset.
+* Use Paste function to limit the results, make sure all results are later than 2012. Also, the organism was set to Hono sapiens, the title was set to obese, and the technology was set to high throughput seq. After a search, I choose to use [GSE145412](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145412 ) as my dataset.
 
 **_conclusion_**
