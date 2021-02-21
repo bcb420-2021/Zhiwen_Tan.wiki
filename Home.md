@@ -1,4 +1,5 @@
 ## Welcome to the Zhiwen_Tan wiki!
 
-### [Journal](https://github.com/bcb420-2021/Zhiwen_Tan/wiki/Journal)
-### [Assignment 1 journal](https://github.com/bcb420-2021/Zhiwen_Tan/wiki/Journal#assignment-1)
+## Journals
+#### [Journal](https://github.com/bcb420-2021/Zhiwen_Tan/wiki/Journal)
+#### [Assignment 1 journal](https://github.com/bcb420-2021/Zhiwen_Tan/wiki/Journal#assignment-1)
