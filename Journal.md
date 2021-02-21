@@ -33,12 +33,28 @@ Time estimated: 2 h; taken 2 h; date started: 2021-01-11; date completed: 2021-0
 ## Assignment 1
 **_objective_**
 
-Time estimated: 2 days; taken 2 days; date started: 2021-02-16; date completed: 2021-02-18
+Time estimated: 2 days; taken 3 days; date started: 2021-02-18; date completed: 2021-02-21
 
 **_progress_**
 
+**1. Finding dataset**
 * Download GEOmetadb through Rstudio 
 * Search for a dataset Using GEOmetadb
-* Use Paste function to limit the results, make sure all results are later than 2012. Also, the organism was set to Hono sapiens, the title was set to obese, and the technology was set to high throughput seq. After a search, I choose to use [GSE145412](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145412 ) as my dataset.
+* Use Paste function to limit the results, make sure all results are later than 2012. Also, the organism was set to Hono sapiens, the title was set to obese, and the technology was set to high throughput seq. After the search, I choose to use [GSE145412](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145412 ) as my dataset.
+
+**2. Clean the dataset**
+* The first thing is to download the dataset. If the dataset has not been download yet, we will download the dataset using `getGEOSuppFiles('GSE145412')`; and we also store the file as a .rds file for future use. Otherwise, the script will read the .rds file to ensure the dataset will not be download multiple times.
+* Then we can access the data by calling `View(mets_data)`, the platform information can also be printed in the HTML file. 
+* After assessing data, I start to grouping each sample. Because the original dataset does not indicate grouping, so I need to split all 4 groups manually. The four groups include health lean, health obese, disease lean, and disease obese (disease represents metabolic syndrome). 
+* The next step is to remove all low count genes. Since each group has 8 samples, so in my case n = 8. There are 47453 samples with low counts, and 16224 samples remain for further analysis. 
+* Since the dataset provided HUGO gene symbols, so there is no need to convert it again. but if the dataset does not contain the HUGO column, then we will use biomart package to map the Ensembl gene ids to HGNC gene symbols according to the lecture.
+* Then I need to know how many genes have no HUGO symbol in the dataset, the result shows there are 3.6 percent of genes have no HUGO symbol. I decide to keep all genes with no HUGO symbol for further analysis. 
+* The next problem is to deal with duplicate rows, the result shows most of the duplicate gene names are Y_RNA, SNOR and U, but in order to make them unique, I will take the average for the duplicates.
+
+**3. Normalization**
+* The first step of normalization is to choose which method to use. In my case, I chose TMM method for normalization because this method will normalize data according to samples.
+* The next step is to use edgeR package to perform TMM according to my grouping. At this point, we got the filtered_data_matrix which contains 32 numeric columns and all rows have a unique HUGO symbol, and the HUGO symbols have been defined as rownames of the matrix. we can convert the matrix back to dataframe to make sure the dataframe is fit for the requirement. 
+* The last step is the compare the boxplot and density plot for the pre and post normalized data. the results are shown as below.
+
 
 **_conclusion_**
