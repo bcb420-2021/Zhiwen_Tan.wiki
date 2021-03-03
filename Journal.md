@@ -1,6 +1,8 @@
 - [Journal](#journal)
   * [Set up environment](#set-up-environment)
   * [Assignment 1](#assignment-1)
+  * [Homework 1](#homework-1)
+
 # Journal
 ## Set up environment
 **_objective_**
@@ -60,3 +62,21 @@ Time estimated: 2 days; taken 3 days; date started: 2021-02-18; date completed: 
 * This assignment focused on processing dataset from the GEO website. The first thing we did is to find a dataset, the second step is to clean up low count genes, the third step is to map the gene id to the HUGO gene name using biomart (In my case, the dataset already gives the HUGO gene name). The next step is to find how many genes have gene id, but can not map to HUGO gene symbols. The next thing is to deal with duplicate HUGO symbols. After all the clean-up, we can finally use edgeR package to perform the normalization to the dataset. The final step is to compute the boxplot and density plot for the pre and post normalized data.
 
 * The next step is to do further analysis on the same dataset. 
+
+## Annotation resource journal entry
+**_objective_**
+* Find an annotation data set for human genes
+* Add the annotation source in the journal and add it to the Student wiki
+* Answer questions about the data set
+
+Time estimated: 2 h; taken 2 h; date started: 2021-03-02; date completed: 2021-03-03
+
+**_progress_**
+* TCGA (The Cancer Genome Atlas) is a database that contains genome data on different kinds of cancer. [Here is the link to the database](https://www.cancer.gov/about-nci/organization/ccg/research/structural-genomics/tcga).
+* The most recent update for this database performed on February 02, 2021. It was published in the US. [link to the database](https://portal.gdc.cancer.gov/).
+* This database will update their data regularly, different client samples will be added to the database.
+* The data can be download in varieties of data formats such as txt and vcf. It does not have specific data formats since different experiments may upload different formate of data.
+* The identifier in this database begins with TCGA. A project name will begin with TCGA and plus the cancer type (TCGA-BRCA will represent the breast cancer data set). A case ID will be TCGA + barcode. A complete TCGA barcode will include TSS, participant, sample, vial, portion, analyte, plate, and center. The barcode is complex because different vials will go through different types of analysis. To make everything clear, this barcode system is necessary.
+
+**_conclusion_**
+* TCGA is a very important database that contains lots of cancer data. The mutations among patients will be recorded and present in different types of files. TCGA data can also be download from firebrowser, this makes the data easier to gather.
