@@ -63,7 +63,7 @@ Time estimated: 2 days; taken 3 days; date started: 2021-02-18; date completed: 
 
 * The next step is to do further analysis on the same dataset. 
 
-## Annotation resource journal entry
+## Homework 1
 **_objective_**
 * Find an annotation data set for human genes
 * Add the annotation source in the journal and add it to the Student wiki
