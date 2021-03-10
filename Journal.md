@@ -2,6 +2,7 @@
   * [Set up environment](#set-up-environment)
   * [Assignment 1](#assignment-1)
   * [Homework 1](#homework-1)
+  * [Homework 2](#homework-2)
 
 # Journal
 ## Set up environment
