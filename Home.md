@@ -4,3 +4,4 @@
 #### [Journal](https://github.com/bcb420-2021/Zhiwen_Tan/wiki/Journal)
 #### [Assignment 1 journal](https://github.com/bcb420-2021/Zhiwen_Tan/wiki/Journal#assignment-1)
 #### [Homework 1 journal](https://github.com/bcb420-2021/Zhiwen_Tan/wiki/Journal#homework-1)
+#### [Homework 2 journal](https://github.com/bcb420-2021/Zhiwen_Tan/wiki/Journal#homework-2)
