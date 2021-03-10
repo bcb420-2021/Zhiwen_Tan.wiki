@@ -80,3 +80,59 @@ Time estimated: 2 h; taken 2 h; date started: 2021-03-02; date completed: 2021-0
 
 **_conclusion_**
 * TCGA is a very important database that contains lots of cancer data. The mutations among patients will be recorded and present in different types of files. TCGA data can also be download from firebrowser, this makes the data easier to gather.
+
+## Homework 2
+**_objective_**
+
+Using g:profile to practice enrichment analysis, and understand what information it can give.
+
+Time estimated: 2 h; taken 2 h; date started: 2021-03-09; date completed: 2021-03-09
+
+**_progress_**
+
+* Running the Query using genelist.txt
+* Setup g:profile parameters: data sources as Reactome, Go biologoical process, and Wiki pathways. Significance threshold (under Advanced options) to Benjamini hochberg method.
+
+**_questions_**
+* **_What is the top term returned in each data source?_**
+
+The top term returned in Go biologoical process is Immune response
+The top term returned in Reactome is Immune System
+The top term returned in WikiPathways is Allograft Rejection
+
+* **_How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)_**
+
+GO biological process: The genesets of 2326 genes are under the "Immune System"
+
+Reactome: The genesets of 2116 genes are under the "Immune System"
+
+wiki pathways: The genesets of 89 genes are under the "Allograft Rejection" 
+
+* **_How many genes from our query are found in the above genesets?_**
+
+GO biological process: The genesets of 283 genes are under the "Immune System"
+
+Reactome: The genesets of 222 genes are under the "Immune System"
+
+wiki pathways: The genesets of 33 genes are under the "Allograft Rejection" 
+
+* **_Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?_**
+
+Yes, the results changed. Now the top term returned for Reactome, and GO biological process become "cellular response to interferon-gamma", "Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell". The wiki pathways result unchanged.   
+
+* **_Which of the 4 ovarian cancer expression subtypes do you think this list represents?_**
+
+Based on all of the genesets, we can see the terms are immune-related genes. I would say this list represents the immunoreactive subtype.
+
+* **_Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?_**
+
+Yes, It is associated with the terms "response to stimulus","response to stress","cellular response to stimulus","positive regulation of biological process", "positive regulation of cellular process", "negative regulation of biological process", "negative regulation of cellular process", "positive regulation of metabolic process", "positive regulation of macromolecule metabolic process", "biological regulation", "negative regulation of metabolic process", "positive regulation of gene expression", "regulation of biological process", "regulation of cellular process", and "regulation of gene expression".
+
+**_conclusion_**
+* This homework focused on how g:profiler works. In general, GO and Reactome has a similar amount of genes in the geneset, and when limiting the size, the top results for both of them changes. Wiki pathways have smaller genesets returned. g:profler is a very useful tool when analyzing data.
+
+**_citation_**
+* Reimand, J., Kull, M., Peterson, H., Hansen, J., &amp; Vilo, J. (2007). G:Profiler—a web-based toolset for FUNCTIONAL profiling of GENE lists from large-scale experiments. Nucleic Acids Research, 35(Suppl_2). doi:10.1093/nar/gkm226
+
+![Creative Commons Attribution 4.0 International License](https://github.com/creativecommons/cc-cert-core/blob/master/images/cc-by-88x31.png "CC BY")
+Licensed under a [Creative Commons Attribution 4.0 International License (CC BY)](https://creativecommons.org/licenses/by/4.0/).
