@@ -148,10 +148,32 @@ Time estimated: 2 days; taken 3 days; date started: 2021-03-11; date completed: 
 
 **_progress_**
 
-**_questions_**
+**1. Summarize Assignment 1**
+* Install all packages if needed.
+* Show information about this dataset (GSE145412) includes platform information and the description.
+* Show the boxplot and density plot for the normalized data
+
+**2. Differential Gene Expression**
+* Create a heat map for the normalized data
+* Use limma package to make an MDS plot for the heat map
+* Reintroduce the group (HO, HL, DO, DL) where H stands for Healthy, L for Lean, D for Disease, O for Obese.
+* Create a model matrix and fit normalized data into the model, only used disease (H - healthy, D - disease) column for analysis. Then apply empirical Bayes to compute differential expression. After that, we can extract the number of genes that have a significant(p-value less than 0.05).
+* Use Multiple Hypothesis Correction to try to save the data
+* Create a model matrix and fit normalized data into the model, use both body type and disease column for analysis. Then the process is the same as above. unfortunately, there are still no genes that passed the correction.
+* Get top fit genes using the BH method
+* Create an MA plot for the top fit group and highlight those genes we are interested in.
+* Visualize tophits using three heat maps, the first one has only one constraint (p-value < 0.05), the second one has two constraints (disease/healthy group and p-value < 0.05), The last one has two constraints (disease/healthy group and p-value < 0.01). we can clearly see the clustering pattern, bottom left and the top right has mostly blue color, bottom right, and top left shows more red color.
+
+**3. Thresholded over-representation analysis**
+* Create threshold list for further analysis
+* Write all up-regulated genes, down-regulated genes, and all genes into three different text files under the data folder.
+* Use g:Profiler to perform enrichment analysis for all up-regulated genes, down-regulated genes, and differentially expressed genes. the significance threshold was set to BH, User threshold was set to 0.05, Data sources are set to GO biological process, KEGG, Reactome, and WikiPathways.
+* Use the result to answer the four questions in this section.
+* Interpret results
 
 **_conclusion_**
-* This homework focused on how g:profiler works. In general, GO and Reactome has a similar amount of genes in the geneset, and when limiting the size, the top results for both of them changes. Wiki pathways have smaller genesets returned. g:profler is a very useful tool when analyzing data.
+* This assignment focused on Differential Gene Expression and ORA analysis. the first thing we did is summarize the result for assignment 1. The second step is to create a simple model with the consideration of disease. Then we use multiple hypothesis testing to create a complex model with the consideration of both body type and disease. After that, we draw a MA plot and highlight all genes of interest. As a result, we use heatmaps to visualize the tophit genes. After that, we create three text files that store names of up-regulated genes, down-regulated genes, and all genes. Finally, we run g:Profiler for up, down, and differentially expressed genes and interpret the results.
+* the next step is to do a data set pathway and network analysis using the same dataset.
 
 **_citation_**
 * Citations can be found in BCB420_A2.Rmd
