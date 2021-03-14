@@ -64,6 +64,9 @@ Time estimated: 2 days; taken 3 days; date started: 2021-02-18; date completed: 
 
 * The next step is to do further analysis on the same dataset. 
 
+**_citation_**
+Citations can be found in BCB420_A1.Rmd
+
 ## Homework 1
 **_objective_**
 * Find an annotation data set for human genes
@@ -134,6 +137,23 @@ Yes, It is associated with the terms "response to stimulus","response to stress"
 
 **_citation_**
 * Reimand, J., Kull, M., Peterson, H., Hansen, J., &amp; Vilo, J. (2007). G:Profiler—a web-based toolset for FUNCTIONAL profiling of GENE lists from large-scale experiments. Nucleic Acids Research, 35(Suppl_2). doi:10.1093/nar/gkm226
+
+## Assignment 2
+**_objective_**
+
+Differential Gene expression and Preliminary ORA
+
+Time estimated: 2 days; taken 3 days; date started: 2021-03-11; date completed: 2021-03-14
+
+**_progress_**
+
+**_questions_**
+
+**_conclusion_**
+* This homework focused on how g:profiler works. In general, GO and Reactome has a similar amount of genes in the geneset, and when limiting the size, the top results for both of them changes. Wiki pathways have smaller genesets returned. g:profler is a very useful tool when analyzing data.
+
+**_citation_**
+* Citations can be found in BCB420_A2.Rmd
 
 ![Creative Commons Attribution 4.0 International License](https://github.com/creativecommons/cc-cert-core/blob/master/images/cc-by-88x31.png "CC BY")
 Licensed under a [Creative Commons Attribution 4.0 International License (CC BY)](https://creativecommons.org/licenses/by/4.0/).
