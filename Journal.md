@@ -4,6 +4,7 @@
   * [Homework 1](#homework-1)
   * [Homework 2](#homework-2)
   * [Assignment 2](#assignment-2)
+  * [Homework 3](#homework-3)
 
 # Journal
 ## Set up environment
@@ -177,6 +178,18 @@ Time estimated: 2 days; taken 3 days; date started: 2021-03-11; date completed: 
 
 **_citation_**
 * Citations can be found in BCB420_A2.Rmd
+
+## Homework 3
+**_objective_**
+
+Time estimated: 2 h; taken 2 h; date started: 2021-03-23; date completed: 2021-03-23
+
+**_progress_**
+
+**_question_**
+
+**_conclusion_**
+
 
 ![Creative Commons Attribution 4.0 International License](https://github.com/creativecommons/cc-cert-core/blob/master/images/cc-by-88x31.png "CC BY")
 Licensed under a [Creative Commons Attribution 4.0 International License (CC BY)](https://creativecommons.org/licenses/by/4.0/).
