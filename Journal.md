@@ -182,14 +182,46 @@ Time estimated: 2 days; taken 3 days; date started: 2021-03-11; date completed: 
 ## Homework 3
 **_objective_**
 
+* perform a GSEA preranked analysis using the following parameters: mesenchymal vs immuno rank file, genesets from the baderlab geneset collection from March 1, 2021 containing GO biological process, no IEA and pathways. maximum geneset size of 200, minimum geneset size of 15, gene set permutation.
 Time estimated: 2 h; taken 2 h; date started: 2021-03-23; date completed: 2021-03-23
 
 **_progress_**
+* Download mesenchymal vs immuno rank file from github
+* Downloaded Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt file from Bader Lab
+* Downloaded GSEA windows client
+* Load rnk and gmt file to GSEA.
+* Go to RunGSEAPreranked
+* Selected my gene sets database and rank list
+* Set Collapse to "no collapse"
+* Set Number of permutation = 1000, Max size = 200, Min size = 15
+* After it finished running, it gives the "index.html" file, it shows the pos (Mesenchymal) and neg (Immunoreactive)
+* After click detail, it shows the enrichment results in html format.
 
 **_question_**
+* Explain the reasons for using each of the above parameters.
 
-**_conclusion_**
+We set the max to 200 because GSEA is not able to normalize extremely large datasets, so it is better to set the max to 200. Also, this setting can give results faster. The min was set to 15,  this is because we want to avoid GSEA normalizing extremely small datasets. We also set the gene set permutation to 1000, because the estimation would be more stable as the permutation number greater.
 
+* What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: What is its pvalue, ES, NES and FDR associated with it. How many genes in its leading edge? What is the top gene associated with this geneset.
+
+HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION is the top gene set for the Mesenchymal sub-type.
+
+P-value: 0.00, ES: 0.86, NES: 2.57, FDR: 0.00
+
+genes in its leading edge: 145
+
+FBN1 is the top gene associated with this geneset
+
+HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE is the top gene set returned for the Immunoreactive sub-type
+
+P-value: 0.00, ES: -0.86, NES: -2.93, FDR: 0.00
+
+genes in its leading edge: 79
+
+GBP4 is the top gene associated with this geneset
+
+**_citation_**
+* Data formats. (n.d.). Retrieved March 23, 2021, from https://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Data_formats
 
 ![Creative Commons Attribution 4.0 International License](https://github.com/creativecommons/cc-cert-core/blob/master/images/cc-by-88x31.png "CC BY")
 Licensed under a [Creative Commons Attribution 4.0 International License (CC BY)](https://creativecommons.org/licenses/by/4.0/).
