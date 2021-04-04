@@ -67,7 +67,7 @@ Time estimated: 2 days; taken 3 days; date started: 2021-02-18; date completed: 
 * The next step is to do further analysis on the same dataset. 
 
 **_citation_**
-Citations can be found in BCB420_A1.Rmd
+* Citations can be found in BCB420_A1.Rmd
 
 ## Homework 1
 **_objective_**
