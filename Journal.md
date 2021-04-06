@@ -177,7 +177,7 @@ Time estimated: 2 days; taken 3 days; date started: 2021-03-11; date completed: 
 * the next step is to do a data set pathway and network analysis using the same dataset.
 
 **_citation_**
-* Citations can be found in BCB420_A2.Rmd
+* Citations can be found in A2_ZhiwenTan.bib
 
 ## Homework 3
 **_objective_**
@@ -222,6 +222,47 @@ GBP4 is the top gene associated with this geneset
 
 **_citation_**
 * Data formats. (n.d.). Retrieved March 23, 2021, from https://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Data_formats
+
+## Assignment 3
+**_objective_**
+
+Data set Pathway and Network Analysis
+
+Time estimated: 2 days; taken 4 days; date started: 2021-04-02; date completed: 2021-04-06
+
+**_progress_**
+
+**1. Summarize Assignment 1 and Assignment 2**
+* Install all packages if needed.
+* Show information about this dataset (GSE145412) includes platform information and the description.
+* Show the boxplot and density plot for the normalized data
+* Differential gene expression, visualize top hit result using heat map
+* Use g:profiler to perform a threshold analysis, and creat a rank file for MetS vs Normal
+
+**2. Non-thresholded Gene set Enrichment Analysis**
+* Convert the text file into a rank file formate 
+* Setup GSEA in Rstudio using parameters
+* Download gmt file from baderlab website, make sure to get the gmt that has all the pathways and does not include terms inferred from electronic annotations(IEA)
+* Run GSEA with maximum geneset size of 200, minimum geneset size of 15 and gene set permutation, rank file will be the file we just created.
+* Compare the result with thresholded analysis, the results are similar. only the up-regulated group top hit changes, but since the dataset is so small, so nothing can be concluded from it.
+
+**3. Visualize Gene set Enrichment Analysis in Cytoscape**
+* Download Cytoscape for windows 10
+* Perform enrichment analysis using EnrichmentMap app under Cytoscape App section, the major problem I have met is the Cytoscape will give me an error about the "---" symbol from the GSEA result. After searching on the web, I found if I change the "---" symbol from negative and positive result file to 1, the problem can be solved. The original website will be list in the citation.
+* After I got the result, I annotated the network using AutoAnnotate app in Cytoscape and set all parameter to default.
+* Provide a publication-ready figure 
+* Using summarized network(collapse) to create a theme network, then indicate founding in the collapsed network.
+* Interpret the result and compare the result with g:Profiler and the original paper. 
+
+**4. Dark matter analysis**
+
+**_conclusion_**
+* This is the last assignment, and this assignment was focused on sing GSEA and Cytoscape to perform non-thresholded analysis and visualize the result. The first thing we did is to use GSEA to perform non-thresholded analysis and compare the result with thresholded analysis. The result shows there is not much difference. After that, we did a visualization using Cytoscape. The result was consistent with GSEA and g:Profiler result. There is a novel pathway (glycolytic process biosynthetic) in the theme network. This may also be related to MetS or obesity. The last thing I did was capture and drawing a heatmap for Dark Matter.
+* This is the end of the project. The next step would be adding the elements that are missing such as pathway analysis and post-analysis for this dataset.
+
+**_citation_**
+* BaderLab. (n.d.). Latest version of GSEA (4.1.0) on Windows sets some of the p-values and FDR values to "---" · Issue #432 · BaderLab/EnrichmentMapApp. Retrieved April 06, 2021, from https://github.com/BaderLab/EnrichmentMapApp/issues/432
+* Other citations can be found in A3_ZhiwenTan.bib
 
 ![Creative Commons Attribution 4.0 International License](https://github.com/creativecommons/cc-cert-core/blob/master/images/cc-by-88x31.png "CC BY")
 Licensed under a [Creative Commons Attribution 4.0 International License (CC BY)](https://creativecommons.org/licenses/by/4.0/).
