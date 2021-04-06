@@ -263,6 +263,12 @@ Time estimated: 2 days; taken 4 days; date started: 2021-04-02; date completed: 
 * Split data into two geneset. The first geneset contains significant genes that are not annotated to any pathways in entire set of pathways used for the analysis. The second geneset contains significant genes that are not annotated to any of the pathways returned in the enrichment analysis.
 * Visualize dark matter with Heatmap
 
+**5. Testing**
+* Pull from github https://github.com/bcb420-2021/Zhiwen_Tan.git
+* Go to current working directory
+* Run the code: `docker run --rm -it -v ${PWD}:/home/rstudio/projects --user rstudio risserlin/em_base_image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A3_ZhiwenTan.Rmd',output_file='/home/rstudio/projects/A3_Zhiwen.html')" > processing_output_filename`
+* Everything looks fine, output correct html file
+
 **_conclusion_**
 * This is the last assignment, and this assignment was focused on sing GSEA and Cytoscape to perform non-thresholded analysis and visualize the result. The first thing we did is to use GSEA to perform non-thresholded analysis and compare the result with thresholded analysis. The result shows there is not much difference. After that, we did a visualization using Cytoscape. The result was consistent with GSEA and g:Profiler result. There is a novel pathway (glycolytic process biosynthetic) in the theme network. This may also be related to MetS or obesity. The last thing I did was capture and drawing a heatmap for Dark Matter.
 * This is the end of the project. The next step would be adding the elements that are missing such as pathway analysis and post-analysis for this dataset.
