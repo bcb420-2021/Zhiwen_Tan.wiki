@@ -256,6 +256,12 @@ Time estimated: 2 days; taken 4 days; date started: 2021-04-02; date completed: 
 * Interpret the result and compare the result with g:Profiler and the original paper. 
 
 **4. Dark matter analysis**
+* Install GSA package for further analysis
+* load GSEA positive and negative results, rank file, expression data file.
+* Set FDR threshold to 0.001, then start to extract all dark matter
+* Install VennDiagram, then draw the Venn Diagram for dark matter
+* Split data into two geneset. The first geneset contains significant genes that are not annotated to any pathways in entire set of pathways used for the analysis. The second geneset contains significant genes that are not annotated to any of the pathways returned in the enrichment analysis.
+* Visualize dark matter with Heatmap
 
 **_conclusion_**
 * This is the last assignment, and this assignment was focused on sing GSEA and Cytoscape to perform non-thresholded analysis and visualize the result. The first thing we did is to use GSEA to perform non-thresholded analysis and compare the result with thresholded analysis. The result shows there is not much difference. After that, we did a visualization using Cytoscape. The result was consistent with GSEA and g:Profiler result. There is a novel pathway (glycolytic process biosynthetic) in the theme network. This may also be related to MetS or obesity. The last thing I did was capture and drawing a heatmap for Dark Matter.
