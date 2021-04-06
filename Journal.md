@@ -62,6 +62,12 @@ Time estimated: 2 days; taken 3 days; date started: 2021-02-18; date completed: 
 * The next step is to use the edgeR package to perform TMM according to my grouping. At this point, we got the filtered_data_matrix which contains 32 numeric columns and all rows have a unique HUGO symbol, and the HUGO symbols have been defined as rownames of the matrix.  
 * The last step is the compare the boxplot and density plot for the pre and post normalized data. the results are in the HTML file. Since we need a dataframe as the final result, we need to make sure the dataframe is in the correct format.
 
+**4. Testing**
+* Pull from github https://github.com/bcb420-2021/Zhiwen_Tan.git
+* Go to current working directory
+* Run the code: `docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/BCB420_A1.Rmd',output_file='/home/rstudio/projects/A1_Zhiwen.html')" > processing_output_filename`
+* Everything looks fine, output correct html file
+
 **_conclusion_**
 * This assignment focused on processing dataset from the GEO website. The first thing we did is to find a dataset, the second step is to clean up low count genes, the third step is to map the gene id to the HUGO gene name using biomart (In my case, the dataset already gives the HUGO gene name). The next step is to find how many genes have gene id, but can not map to HUGO gene symbols. The next thing is to deal with duplicate HUGO symbols. After all the clean-up, we can finally use edgeR package to perform the normalization to the dataset. The final step is to compute the boxplot and density plot for the pre and post normalized data.
 
@@ -172,6 +178,12 @@ Time estimated: 2 days; taken 3 days; date started: 2021-03-11; date completed: 
 * Use g:Profiler to perform enrichment analysis for all up-regulated genes, down-regulated genes, and differentially expressed genes. the significance threshold was set to BH, User threshold was set to 0.05, Data sources are set to GO biological process, KEGG, Reactome, and WikiPathways.
 * Use the result to answer the four questions in this section.
 * Interpret results
+
+**4. Testing**
+* Pull from github https://github.com/bcb420-2021/Zhiwen_Tan.git
+* Go to current working directory
+* Run the code: `docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2_ZhiwenTan.Rmd',output_file='/home/rstudio/projects/A2_Zhiwen.html')" > processing_output_filename`
+* Everything looks fine, output correct html file
 
 **_conclusion_**
 * This assignment focused on Differential Gene Expression and ORA analysis. the first thing we did is summarize the result for assignment 1. The second step is to create a simple model with the consideration of disease. Then we use multiple hypothesis testing to create a complex model with the consideration of both body type and disease. After that, we draw a MA plot and highlight all genes of interest. As a result, we use heatmaps to visualize the tophit genes. After that, we create three text files that store names of up-regulated genes, down-regulated genes, and all genes. Finally, we run g:Profiler for up, down, and differentially expressed genes and interpret the results.
