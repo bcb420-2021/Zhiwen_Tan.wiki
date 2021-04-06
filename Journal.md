@@ -5,6 +5,7 @@
   * [Homework 2](#homework-2)
   * [Assignment 2](#assignment-2)
   * [Homework 3](#homework-3)
+  * [Assignment 3](#assignment-3)
 
 # Journal
 ## Set up environment
